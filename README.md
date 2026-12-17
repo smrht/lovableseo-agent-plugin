@@ -8,6 +8,18 @@ Install the plugin archive in a host that supports Agent Plugins, or load `skill
 
 Source and examples are MIT licensed. This is an independent plugin; it is not an official n8n or Lovable integration. No production service is activated by installation.
 
+## Start with one page
+
+Save the page's original HTML and its rendered DOM, then ask:
+
+> Compare these two files for the title, canonical URL, robots directives and internal links. Show the evidence for each difference, fix one confirmed issue and repeat the comparison.
+
+Keep the two captures and the result with your release notes. Repeat the check after changing rendering, navigation or page templates. Passing these checks does not prove that Google has crawled or indexed the page.
+
+## Need help with search intent and page content?
+
+The optional [LovableSEO service](https://lovableseo.nl/?utm_source=chatgpt&utm_medium=plugin_readme&utm_campaign=lovableseo#pakket) covers keyword research, page improvements and Search Console follow-up. The current package is €495; read the scope and request it on the website. The local plugin remains free and does not require that service.
+
 Run the local regression checks:
 
 ```sh
